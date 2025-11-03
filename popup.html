@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube Skip Placements</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #111;
+      color: #fff;
+      margin: 0;
+      padding: 16px;
+      width: 240px;
+    }
+    h1 {
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 8px 0;
+    }
+    input[type="checkbox"] {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>YouTube Skip Placements</h1>
+
+  <label>
+    <span>Extension activée</span>
+    <input type="checkbox" id="enabled" />
+  </label>
+
+  <label>
+    <span>Skip automatique</span>
+    <input type="checkbox" id="autoSkip" />
+  </label>
+
+  <script src="popup.js"></script>
+</body>
+</html>
